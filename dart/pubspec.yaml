@@ -1,6 +1,6 @@
 name: apiverve_romannumeralmath
 description: "Roman Numeral Math computes addition, subtraction, multiplication, and division between two Roman numerals. It returns the calculated result and complete equation in both Roman numeral and standard integer formats."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/romannumeralmath?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/romannumeralmath-api/tree/main/dart
 
